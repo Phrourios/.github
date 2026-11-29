@@ -41,9 +41,9 @@ MalCap is our open-source endpoint project. It detects what an attack does, not 
 looks like, and every verdict names the rule and the behavior that matched. Code and roadmap:
 [malcap.org](https://malcap.org).
 
-The rest of the portfolio is in this organization: binary change intelligence, firmware lineage,
-detection validation, protocol reconstruction, cyber reconstitution, and the resilience lane.
-See [the repositories](https://github.com/orgs/Phrourios/repositories).
+The rest of the portfolio is in this organization and stays private until it is published:
+binary change intelligence, firmware lineage, detection validation, protocol reconstruction, cyber
+reconstitution, and the resilience lane.
 
 ## Contact
 
