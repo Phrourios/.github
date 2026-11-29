@@ -49,7 +49,7 @@ reconstitution, and the resilience lane.
 
 - Web: [phrourios.com](https://phrourios.com/)
 - Email: [contact@phrourios.com](mailto:contact@phrourios.com)
-- Security reports: see `SECURITY.md` in the affected repository.
+- Security reports: [security@phrourios.com](mailto:security@phrourios.com). Do not open a public issue.
 - Principal: T. Tindall.
 
 <sub>Phrourios (φρούριος): Greek for a garrison fort. Phrourios Security is a trade name of
