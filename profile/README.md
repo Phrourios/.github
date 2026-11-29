@@ -5,9 +5,9 @@
 <p align="center"><strong>Security operations you can prove.</strong></p>
 
 <p align="center">
-  <a href="https://phrourios.com/">phrourios.com</a> &nbsp;·&nbsp;
-  <a href="https://malcap.org/">MalCap</a> &nbsp;·&nbsp;
-  <a href="mailto:contact@phrourios.com">contact@phrourios.com</a>
+  <a href="https://phrourios.com/"><img alt="Website" src="https://img.shields.io/badge/website-phrourios.com-4FD6CF"></a>
+  <a href="https://malcap.org/"><img alt="MalCap" src="https://img.shields.io/badge/open_source-MalCap-6F7C80"></a>
+  <a href="mailto:contact@phrourios.com"><img alt="Contact" src="https://img.shields.io/badge/contact-email-6F7C80"></a>
 </p>
 
 Phrourios is a veteran-owned security firm in Colorado. We test what an attacker would, inside
