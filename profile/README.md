@@ -8,6 +8,7 @@
   <a href="https://phrourios.com/"><img alt="Website" src="https://img.shields.io/badge/website-phrourios.com-4FD6CF"></a>
   <a href="https://malcap.org/"><img alt="MalCap" src="https://img.shields.io/badge/open_source-MalCap-6F7C80"></a>
   <a href="mailto:contact@phrourios.com"><img alt="Contact" src="https://img.shields.io/badge/contact-email-6F7C80"></a>
+  <a href="https://linkedin.com/company/phrourios-security"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Phrourios_Security-0A66C2"></a>
 </p>
 
 Phrourios is a veteran-owned security firm in Colorado. We test what an attacker would, inside
@@ -48,6 +49,7 @@ reconstitution, and the resilience lane.
 ## Contact
 
 - Web: [phrourios.com](https://phrourios.com/)
+- LinkedIn: [Phrourios Security](https://linkedin.com/company/phrourios-security)
 - Email: [contact@phrourios.com](mailto:contact@phrourios.com)
 - Security reports: [security@phrourios.com](mailto:security@phrourios.com). Do not open a public issue.
 - Principal: T. Tindall.
